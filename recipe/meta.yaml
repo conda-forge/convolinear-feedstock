@@ -1,4 +1,4 @@
-{% set version = "0.2.1" %}
+{% set version = "0.3.0" %}
 
 package:
   name: convolinear
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/convolinear/convolinear-{{ version }}.tar.gz
-  sha256: 063df99298f95f362ac766bfcfc36511ad4f9253c61380e9592a029c3972770f
+  sha256: edde2352e4b2a142e2905d80bc6a31ef666e6777a0956b5f87755a1b6844998e
 
 build:
   noarch: python
